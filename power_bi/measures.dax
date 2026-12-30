@@ -1,0 +1,37 @@
+-- Create these measures in Power BI (Modeling > New measure).
+-- Table names should match the imported CSV names.
+
+Total Items = DISTINCTCOUNT(order_items[order_item_id])
+
+Returned Items =
+CALCULATE(
+    DISTINCTCOUNT(order_items[order_item_id]),
+    order_items[is_returned] = TRUE()
+)
+
+Return Rate = DIVIDE([Returned Items], [Total Items], 0)
+
+Total Item Revenue = SUM(order_items[item_revenue])
+
+Refund Amount = SUM(returns[refund_amount])
+
+Return Rate Baseline =
+CALCULATE(
+    [Return Rate],
+    REMOVEFILTERS(products[brand]),
+    REMOVEFILTERS(products[category])
+)
+
+Return Rate vs Baseline = [Return Rate] - [Return Rate Baseline]
+
+-- Optional flag. Use with brand/category visual and ensure sufficient item volume.
+Brand Category Flag =
+IF(
+    [Total Items] >= 30 &&
+    [Return Rate] > [Return Rate Baseline] + 0.05,
+    "Review",
+    "Within heuristic"
+)
+
+-- Note: The +5 percentage-point flag is an illustrative threshold.
+-- Validate thresholds with adequate history and business context before drawing conclusions.

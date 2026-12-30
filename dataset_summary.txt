@@ -1,0 +1,6 @@
+customers: 1200
+products: 180
+orders: 4200
+order_items: 5831
+returns: 977
+return_rate: 0.16755273537986623

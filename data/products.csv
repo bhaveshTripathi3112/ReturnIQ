@@ -1,0 +1,181 @@
+product_id,brand,category,subcategory,list_price,size_sensitive
+P0001,Everlane,Footwear,Sneakers,6947.32,True
+P0002,ModeLab,Home & Living,Kitchen,6596.99,False
+P0003,Cedar,Beauty,Fragrance,7124.24,False
+P0004,Vivid,Men's Fashion,Jackets,1380.3,True
+P0005,Vivid,Home & Living,Storage,4183.76,False
+P0006,UrbanThread,Accessories,Belts,6024.28,False
+P0007,UrbanThread,Accessories,Sunglasses,8866.37,False
+P0008,Mosaic,Women's Fashion,Jeans,6709.28,True
+P0009,UrbanThread,Beauty,Fragrance,751.14,False
+P0010,BluePeak,Men's Fashion,Jackets,4610.42,True
+P0011,BluePeak,Accessories,Watches,4397.77,False
+P0012,Mosaic,Accessories,Belts,3938.55,False
+P0013,Vivid,Women's Fashion,Dresses,1128.45,True
+P0014,Vivid,Accessories,Bags,7296.71,False
+P0015,Mosaic,Home & Living,Bedding,7473.21,False
+P0016,Cedar,Footwear,Sneakers,3604.24,True
+P0017,Mosaic,Men's Fashion,Jeans,1338.83,True
+P0018,Mosaic,Accessories,Belts,6533.02,False
+P0019,Aster,Footwear,Sandals,7841.93,True
+P0020,Northstar,Women's Fashion,Ethnic Wear,7286.5,True
+P0021,ModeLab,Women's Fashion,Tops,2416.0,True
+P0022,Mosaic,Accessories,Belts,7778.88,False
+P0023,Cedar,Footwear,Boots,4824.81,True
+P0024,Vivid,Home & Living,Decor,653.62,False
+P0025,Vivid,Footwear,Boots,8101.46,True
+P0026,Northstar,Accessories,Sunglasses,2442.86,False
+P0027,Mosaic,Footwear,Formal Shoes,3392.07,True
+P0028,Cedar,Footwear,Sneakers,2969.92,True
+P0029,Mosaic,Home & Living,Kitchen,3812.68,False
+P0030,Everlane,Men's Fashion,Jackets,8023.4,True
+P0031,UrbanThread,Footwear,Sandals,1128.38,True
+P0032,Mosaic,Footwear,Boots,6570.7,True
+P0033,Mosaic,Home & Living,Storage,8988.19,False
+P0034,Vivid,Home & Living,Decor,3907.3,False
+P0035,NovaWear,Accessories,Sunglasses,5342.9,False
+P0036,Vivid,Women's Fashion,Tops,3773.37,True
+P0037,BluePeak,Women's Fashion,Ethnic Wear,4672.48,True
+P0038,BluePeak,Women's Fashion,Dresses,3541.25,True
+P0039,Aster,Home & Living,Bedding,2136.02,False
+P0040,Aster,Beauty,Skincare,4297.21,False
+P0041,UrbanThread,Accessories,Watches,3351.32,False
+P0042,UrbanThread,Men's Fashion,Shirts,8648.2,True
+P0043,BluePeak,Women's Fashion,Ethnic Wear,5050.37,True
+P0044,Aster,Footwear,Boots,8113.17,True
+P0045,NovaWear,Beauty,Skincare,3196.95,False
+P0046,BluePeak,Men's Fashion,Jackets,4953.06,True
+P0047,Aster,Men's Fashion,T-shirts,5479.41,True
+P0048,Everlane,Home & Living,Bedding,2973.7,False
+P0049,Cedar,Home & Living,Kitchen,3172.43,False
+P0050,Northstar,Men's Fashion,Jeans,7918.1,True
+P0051,Mosaic,Women's Fashion,Jeans,5227.81,True
+P0052,Everlane,Footwear,Boots,7139.89,True
+P0053,Vivid,Men's Fashion,Jackets,4494.81,True
+P0054,ModeLab,Accessories,Watches,6200.54,False
+P0055,Mosaic,Beauty,Makeup,1991.54,False
+P0056,Northstar,Beauty,Skincare,1275.29,False
+P0057,Cedar,Men's Fashion,Jackets,8615.01,True
+P0058,BluePeak,Accessories,Sunglasses,4122.56,False
+P0059,Aster,Men's Fashion,Jeans,8653.06,True
+P0060,NovaWear,Men's Fashion,Jackets,752.28,True
+P0061,Vivid,Beauty,Skincare,962.56,False
+P0062,Aster,Home & Living,Kitchen,4837.36,False
+P0063,ModeLab,Women's Fashion,Ethnic Wear,837.26,True
+P0064,Aster,Footwear,Sneakers,3705.74,True
+P0065,Everlane,Beauty,Skincare,6403.43,False
+P0066,Vivid,Women's Fashion,Dresses,2996.82,True
+P0067,ModeLab,Women's Fashion,Tops,3981.84,True
+P0068,Cedar,Beauty,Skincare,1362.81,False
+P0069,UrbanThread,Footwear,Sandals,409.6,True
+P0070,Cedar,Home & Living,Decor,4608.72,False
+P0071,UrbanThread,Accessories,Bags,4108.41,False
+P0072,Vivid,Home & Living,Bedding,7633.35,False
+P0073,Cedar,Men's Fashion,Jeans,3172.42,True
+P0074,Vivid,Men's Fashion,Jackets,4525.83,True
+P0075,Aster,Footwear,Formal Shoes,2361.97,True
+P0076,NovaWear,Accessories,Watches,8400.31,False
+P0077,BluePeak,Footwear,Boots,4361.62,True
+P0078,UrbanThread,Accessories,Sunglasses,1692.9,False
+P0079,ModeLab,Men's Fashion,T-shirts,1587.57,True
+P0080,Northstar,Women's Fashion,Dresses,478.63,True
+P0081,UrbanThread,Footwear,Boots,668.04,True
+P0082,UrbanThread,Beauty,Fragrance,5732.28,False
+P0083,Vivid,Footwear,Sneakers,5294.22,True
+P0084,Aster,Men's Fashion,T-shirts,7704.14,True
+P0085,Vivid,Accessories,Belts,7737.98,False
+P0086,UrbanThread,Men's Fashion,Shirts,1798.59,True
+P0087,Cedar,Women's Fashion,Ethnic Wear,7756.23,True
+P0088,BluePeak,Home & Living,Storage,8300.63,False
+P0089,Aster,Men's Fashion,Shirts,5588.45,True
+P0090,BluePeak,Footwear,Sneakers,3508.21,True
+P0091,ModeLab,Home & Living,Decor,3137.23,False
+P0092,Aster,Accessories,Belts,5565.31,False
+P0093,Cedar,Accessories,Bags,3959.62,False
+P0094,BluePeak,Beauty,Haircare,1070.73,False
+P0095,BluePeak,Home & Living,Kitchen,3378.72,False
+P0096,Cedar,Beauty,Haircare,1822.19,False
+P0097,Everlane,Women's Fashion,Jeans,6488.58,True
+P0098,NovaWear,Footwear,Sandals,3126.52,True
+P0099,UrbanThread,Men's Fashion,Jackets,5505.94,True
+P0100,Cedar,Footwear,Formal Shoes,1634.98,True
+P0101,Northstar,Accessories,Belts,1886.32,False
+P0102,Mosaic,Footwear,Boots,8928.26,True
+P0103,ModeLab,Home & Living,Kitchen,541.59,False
+P0104,Northstar,Accessories,Watches,5426.89,False
+P0105,Aster,Footwear,Boots,8115.8,True
+P0106,ModeLab,Footwear,Boots,5010.32,True
+P0107,NovaWear,Footwear,Formal Shoes,2748.41,True
+P0108,ModeLab,Accessories,Watches,5512.28,False
+P0109,Vivid,Footwear,Sandals,6106.14,True
+P0110,Vivid,Accessories,Watches,555.18,False
+P0111,Vivid,Accessories,Belts,2388.01,False
+P0112,NovaWear,Beauty,Haircare,2580.51,False
+P0113,Cedar,Footwear,Formal Shoes,5159.45,True
+P0114,Vivid,Accessories,Bags,6226.54,False
+P0115,Mosaic,Home & Living,Kitchen,5274.67,False
+P0116,BluePeak,Beauty,Skincare,8856.39,False
+P0117,NovaWear,Beauty,Haircare,4824.41,False
+P0118,Everlane,Accessories,Bags,7244.85,False
+P0119,NovaWear,Accessories,Watches,3907.47,False
+P0120,Everlane,Beauty,Haircare,8050.05,False
+P0121,UrbanThread,Footwear,Boots,6269.2,True
+P0122,Northstar,Accessories,Sunglasses,8668.33,False
+P0123,NovaWear,Home & Living,Storage,2115.06,False
+P0124,BluePeak,Home & Living,Storage,4439.29,False
+P0125,Aster,Home & Living,Decor,7952.95,False
+P0126,BluePeak,Beauty,Skincare,4845.37,False
+P0127,Mosaic,Men's Fashion,T-shirts,6686.77,True
+P0128,ModeLab,Women's Fashion,Dresses,5300.43,True
+P0129,Cedar,Home & Living,Decor,8173.17,False
+P0130,Northstar,Accessories,Bags,7262.64,False
+P0131,Everlane,Men's Fashion,Jeans,2156.82,True
+P0132,BluePeak,Home & Living,Kitchen,598.0,False
+P0133,Vivid,Accessories,Sunglasses,3642.44,False
+P0134,ModeLab,Accessories,Watches,8032.11,False
+P0135,Aster,Footwear,Boots,3143.54,True
+P0136,Everlane,Men's Fashion,Jackets,5395.51,True
+P0137,Northstar,Men's Fashion,Jeans,5574.26,True
+P0138,Everlane,Footwear,Formal Shoes,4420.71,True
+P0139,Mosaic,Accessories,Sunglasses,3642.97,False
+P0140,NovaWear,Footwear,Sneakers,1526.53,True
+P0141,NovaWear,Accessories,Belts,6286.23,False
+P0142,Everlane,Men's Fashion,Shirts,8611.13,True
+P0143,Northstar,Beauty,Skincare,1249.75,False
+P0144,Northstar,Footwear,Sandals,7975.91,True
+P0145,Mosaic,Beauty,Haircare,2136.96,False
+P0146,UrbanThread,Home & Living,Decor,4888.31,False
+P0147,Cedar,Home & Living,Storage,2630.18,False
+P0148,Cedar,Women's Fashion,Tops,4539.83,True
+P0149,Cedar,Women's Fashion,Ethnic Wear,6010.67,True
+P0150,ModeLab,Men's Fashion,Jeans,1350.95,True
+P0151,ModeLab,Accessories,Sunglasses,2934.06,False
+P0152,Aster,Accessories,Watches,7938.71,False
+P0153,Everlane,Women's Fashion,Dresses,8866.29,True
+P0154,Northstar,Home & Living,Kitchen,8594.79,False
+P0155,Vivid,Footwear,Sandals,1584.02,True
+P0156,Northstar,Accessories,Belts,5153.92,False
+P0157,NovaWear,Beauty,Makeup,7672.85,False
+P0158,Cedar,Home & Living,Storage,5063.33,False
+P0159,Northstar,Home & Living,Decor,2577.0,False
+P0160,NovaWear,Footwear,Sandals,7725.63,True
+P0161,Everlane,Beauty,Skincare,6721.11,False
+P0162,UrbanThread,Beauty,Makeup,3591.77,False
+P0163,Mosaic,Men's Fashion,T-shirts,6935.13,True
+P0164,UrbanThread,Men's Fashion,T-shirts,2177.6,True
+P0165,UrbanThread,Beauty,Fragrance,1436.64,False
+P0166,ModeLab,Accessories,Watches,1262.4,False
+P0167,Cedar,Home & Living,Storage,7678.72,False
+P0168,NovaWear,Women's Fashion,Tops,3955.68,True
+P0169,UrbanThread,Home & Living,Storage,2508.23,False
+P0170,UrbanThread,Footwear,Sandals,7720.48,True
+P0171,NovaWear,Footwear,Sneakers,4964.31,True
+P0172,Aster,Footwear,Boots,2504.25,True
+P0173,Mosaic,Women's Fashion,Ethnic Wear,8483.16,True
+P0174,BluePeak,Home & Living,Storage,7084.28,False
+P0175,NovaWear,Accessories,Sunglasses,4618.23,False
+P0176,NovaWear,Beauty,Fragrance,5013.48,False
+P0177,Northstar,Women's Fashion,Dresses,1532.09,True
+P0178,Everlane,Women's Fashion,Dresses,8588.35,True
+P0179,Mosaic,Footwear,Formal Shoes,8596.57,True
+P0180,NovaWear,Women's Fashion,Ethnic Wear,5166.98,True
